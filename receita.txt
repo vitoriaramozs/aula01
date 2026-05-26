@@ -1,0 +1,9 @@
+1. Configurar Git
+git config --global user.name "vitoriaramozs"
+git config --global user.email "vitória.c.o.ramoss@gmail.com"
+
+2. inicializar o git
+git init
+
+3. Criar o repo no GitHub
+Name do repo: Aula01
